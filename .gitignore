@@ -1,0 +1,27 @@
+# Windows Zone.Identifier files
+*.Identifier
+*:Zone.Identifier
+
+# macOS files
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Thumbnails
+._*
+Thumbs.db
+
+# Editor directories and files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Logs
+*.log
+npm-debug.log*
+
+# Optional: If you add Node.js later
+node_modules/
+dist/
